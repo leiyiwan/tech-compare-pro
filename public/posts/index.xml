@@ -6,8 +6,29 @@
     <description>Recent content in Posts on TechComparePro</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 17:06:09 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 09:01:20 +0800</lastBuildDate>
     <atom:link href="https://techcompare.dev/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ChatGPT Plus vs Claude Pro vs Gemini Advanced: Which AI Subscription Is Worth It in 2025</title>
+      <link>https://techcompare.dev/2026/11/chatgpt-plus-vs-claude-pro-vs-gemini-advanced-which-ai-subscription-is-worth-it-in-2025/</link>
+      <pubDate>Sun, 29 Nov 2026 09:01:20 +0800</pubDate>
+      <guid>https://techcompare.dev/2026/11/chatgpt-plus-vs-claude-pro-vs-gemini-advanced-which-ai-subscription-is-worth-it-in-2025/</guid>
+      <description>&lt;h1 id=&#34;chatgpt-plus-vs-claude-pro-vs-gemini-advanced-which-ai-subscription-is-worth-it-in-2025&#34;&gt;ChatGPT Plus vs Claude Pro vs Gemini Advanced: Which AI Subscription Is Worth It in 2025?&lt;/h1&gt;&#xA;&lt;p&gt;Three AI subscriptions, $20 a month each, and a decision that thousands of people are making every day. ChatGPT Plus, Claude Pro, and Gemini Advanced all sit at the same price point, all promise access to the most capable models from their respective labs, and all claim to boost your productivity. So which one actually delivers?&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cursor vs GitHub Copilot vs Windsurf: Best AI Coding Assistant Compared</title>
+      <link>https://techcompare.dev/2026/11/cursor-vs-github-copilot-vs-windsurf-best-ai-coding-assistant-compared/</link>
+      <pubDate>Sun, 29 Nov 2026 09:01:20 +0800</pubDate>
+      <guid>https://techcompare.dev/2026/11/cursor-vs-github-copilot-vs-windsurf-best-ai-coding-assistant-compared/</guid>
+      <description>&lt;h1 id=&#34;cursor-vs-github-copilot-vs-windsurf-best-ai-coding-assistant-compared&#34;&gt;Cursor vs GitHub Copilot vs Windsurf: Best AI Coding Assistant Compared&lt;/h1&gt;&#xA;&lt;p&gt;Three years ago, autocomplete was the ceiling for AI in the editor. Today, developers routinely hand entire features to an assistant, review a diff it generated, and ship it. The market has consolidated around three names: Cursor, GitHub Copilot, and Windsurf. Each takes a different bet on how much of the coding loop an AI should own—and that bet matters more than any benchmark score.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Midjourney vs DALL-E 3 vs Stable Diffusion: Best AI Image Generator Tested</title>
+      <link>https://techcompare.dev/2026/11/midjourney-vs-dall-e-3-vs-stable-diffusion-best-ai-image-generator-tested/</link>
+      <pubDate>Sun, 29 Nov 2026 09:01:20 +0800</pubDate>
+      <guid>https://techcompare.dev/2026/11/midjourney-vs-dall-e-3-vs-stable-diffusion-best-ai-image-generator-tested/</guid>
+      <description>&lt;h1 id=&#34;midjourney-vs-dall-e-3-vs-stable-diffusion-which-ai-image-generator-actually-wins&#34;&gt;Midjourney vs DALL-E 3 vs Stable Diffusion: Which AI Image Generator Actually Wins?&lt;/h1&gt;&#xA;&lt;p&gt;Type &amp;ldquo;a golden retriever wearing a spacesuit, oil painting style&amp;rdquo; into all three tools and you&amp;rsquo;ll get three completely different results. That&amp;rsquo;s the first thing you notice when testing AI image generators side by side — there is no single &amp;ldquo;best&amp;rdquo; tool, only the best tool for what you&amp;rsquo;re trying to make.&lt;/p&gt;&#xA;&lt;p&gt;To sort out the differences, I ran the same set of prompts through Midjourney (v6), DALL-E 3 (via ChatGPT and Bing Image Creator), and Stable Diffusion (SDXL). The tests covered photorealism, text rendering, artistic styles, and prompt adherence. Here&amp;rsquo;s what held up and what fell apart.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>ChatGPT Plus vs Claude Pro: Which AI Chatbot Is Worth $20 a Month in 2025?</title>
       <link>https://techcompare.dev/2026/11/chatgpt-plus-vs-claude-pro-which-ai-chatbot-is-worth-20-a-month-in-2025/</link>
@@ -44,13 +65,6 @@
       <description>&lt;h1 id=&#34;jasper-ai-vs-copyai-best-ai-writing-tool-for-marketing-teams-compared&#34;&gt;Jasper AI vs Copy.ai: Best AI Writing Tool for Marketing Teams Compared&lt;/h1&gt;&#xA;&lt;p&gt;A marketing team of eight sits down on a Monday morning with 40 pieces of content due by Friday: ad variants, email sequences, landing page copy, and a dozen social posts. Two years ago, that workload meant freelance budgets in the five figures. Today, it&amp;rsquo;s a realistic sprint for a team armed with the right AI writing platform—and an impossible one with the wrong tool.&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Midjourney vs DALL-E 3 vs Stable Diffusion: Best AI Image Generator Tested</title>
-      <link>https://techcompare.dev/2026/11/midjourney-vs-dall-e-3-vs-stable-diffusion-best-ai-image-generator-tested/</link>
-      <pubDate>Sat, 28 Nov 2026 13:00:57 +0800</pubDate>
-      <guid>https://techcompare.dev/2026/11/midjourney-vs-dall-e-3-vs-stable-diffusion-best-ai-image-generator-tested/</guid>
-      <description>&lt;h1 id=&#34;midjourney-vs-dall-e-3-vs-stable-diffusion-which-ai-image-generator-actually-wins&#34;&gt;Midjourney vs DALL-E 3 vs Stable Diffusion: Which AI Image Generator Actually Wins?&lt;/h1&gt;&#xA;&lt;p&gt;Type &amp;ldquo;a golden retriever wearing a spacesuit, oil painting style&amp;rdquo; into all three tools and you&amp;rsquo;ll get three images that look like they came from different planets—yet all three are considered state-of-the-art. That gap is exactly why the &amp;ldquo;best AI image generator&amp;rdquo; question is so hard to answer, and why most comparison articles end up useless.&lt;/p&gt;&#xA;&lt;p&gt;So instead of ranking them in a vacuum, I tested the three most talked-about tools on the tasks people actually use them for: photorealistic portraits, stylized art, text rendering, prompt accuracy, and speed. Here&amp;rsquo;s what held up and what didn&amp;rsquo;t.&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>ChatGPT Plus vs Claude Pro: Which AI Assistant Is Worth Your Money in 2025</title>
       <link>https://techcompare.dev/2026/11/chatgpt-plus-vs-claude-pro-which-ai-assistant-is-worth-your-money-in-2025/</link>
       <pubDate>Sat, 28 Nov 2026 09:05:45 +0800</pubDate>
@@ -65,25 +79,11 @@
       <description>&lt;h1 id=&#34;cursor-vs-github-copilot-vs-codeium-which-ai-coding-assistant-wins-for-developers&#34;&gt;Cursor vs GitHub Copilot vs Codeium: Which AI Coding Assistant Wins for Developers?&lt;/h1&gt;&#xA;&lt;p&gt;In the 2023 Stack Overflow Developer Survey, 44% of developers said they already use AI tools in their development process, and another 26% planned to start. Two years later, that adoption curve has steepened dramatically, and the market has consolidated around three names: GitHub Copilot, Cursor, and Codeium. Each takes a fundamentally different approach to the same problem—getting an AI to write, fix, and explain code faster than you can type it yourself.&lt;/p&gt;</description>
     </item>
     <item>
-      <title>ChatGPT Plus vs Claude Pro vs Gemini Advanced: Which AI Subscription Is Worth It in 2025</title>
-      <link>https://techcompare.dev/2026/11/chatgpt-plus-vs-claude-pro-vs-gemini-advanced-which-ai-subscription-is-worth-it-in-2025/</link>
-      <pubDate>Fri, 27 Nov 2026 17:05:33 +0800</pubDate>
-      <guid>https://techcompare.dev/2026/11/chatgpt-plus-vs-claude-pro-vs-gemini-advanced-which-ai-subscription-is-worth-it-in-2025/</guid>
-      <description>&lt;h1 id=&#34;chatgpt-plus-vs-claude-pro-vs-gemini-advanced-which-ai-subscription-is-worth-it-in-2025&#34;&gt;ChatGPT Plus vs Claude Pro vs Gemini Advanced: Which AI Subscription Is Worth It in 2025&lt;/h1&gt;&#xA;&lt;p&gt;Three subscriptions, $20 a month each, and a nagging question: which one actually earns its place on your credit card statement? By early 2025, ChatGPT, Claude, and Gemini had each crossed hundreds of millions of users, and the paid tiers have become the default &amp;ldquo;pro&amp;rdquo; tools for writers, developers, analysts, and students alike. All three cost $19.99 per month on their standard plans. None of them is objectively best. The right choice depends heavily on what you do all day—and, increasingly, on which company&amp;rsquo;s ecosystem you already live in.&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Cursor vs GitHub Copilot vs Windsurf: Best AI Coding Assistant for Developers Compared</title>
       <link>https://techcompare.dev/2026/11/cursor-vs-github-copilot-vs-windsurf-best-ai-coding-assistant-for-developers-compared/</link>
       <pubDate>Fri, 27 Nov 2026 17:05:33 +0800</pubDate>
       <guid>https://techcompare.dev/2026/11/cursor-vs-github-copilot-vs-windsurf-best-ai-coding-assistant-for-developers-compared/</guid>
       <description>&lt;h1 id=&#34;cursor-vs-github-copilot-vs-windsurf-best-ai-coding-assistant-for-developers-compared&#34;&gt;Cursor vs GitHub Copilot vs Windsurf: Best AI Coding Assistant for Developers Compared&lt;/h1&gt;&#xA;&lt;p&gt;In 2023, GitHub Copilot was the default answer to &amp;ldquo;which AI coding assistant should I use?&amp;rdquo; By early 2025, that answer had splintered. Cursor&amp;rsquo;s parent company, Anysphere, reportedly crossed $100 million in annual recurring revenue within roughly two years of launch—a pace few enterprise software companies have matched. Windsurf, meanwhile, emerged from stealth rebranded from Codeium and was soon at the center of a very public acquisition saga involving OpenAI and Google. Three tools, three different philosophies, and a lot of developer opinions in between.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cursor vs GitHub Copilot vs Windsurf: Best AI Coding Assistant Compared</title>
-      <link>https://techcompare.dev/2026/11/cursor-vs-github-copilot-vs-windsurf-best-ai-coding-assistant-compared/</link>
-      <pubDate>Fri, 27 Nov 2026 13:05:22 +0800</pubDate>
-      <guid>https://techcompare.dev/2026/11/cursor-vs-github-copilot-vs-windsurf-best-ai-coding-assistant-compared/</guid>
-      <description>&lt;h1 id=&#34;cursor-vs-github-copilot-vs-windsurf-which-ai-coding-assistant-actually-wins&#34;&gt;Cursor vs GitHub Copilot vs Windsurf: Which AI Coding Assistant Actually Wins?&lt;/h1&gt;&#xA;&lt;p&gt;In a 2024 Stack Overflow survey of more than 65,000 developers, 76% said they were already using or planning to use AI coding tools—up from 70% the year before. But here&amp;rsquo;s the catch: satisfaction is uneven. Many developers describe these tools as either transformative or mildly annoying, depending on which one they picked and how they work. That gap matters, because the three leading options—Cursor, GitHub Copilot, and Windsurf—take genuinely different approaches to the same problem.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Midjourney vs DALL-E 3 vs Stable Diffusion: AI Image Generator Comparison for Creators</title>
