@@ -8,6 +8,27 @@
     <language>en</language>
     <atom:link href="https://techcompare.dev/index.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>ChatGPT Plus vs Claude Pro: Which AI Assistant Is Worth $20 per Month?</title>
+      <link>https://techcompare.dev/2026/12/chatgpt-plus-vs-claude-pro-which-ai-assistant-is-worth-20-per-month/</link>
+      <pubDate>Wed, 09 Dec 2026 17:02:25 +0800</pubDate>
+      <guid>https://techcompare.dev/2026/12/chatgpt-plus-vs-claude-pro-which-ai-assistant-is-worth-20-per-month/</guid>
+      <description>&lt;h1 id=&#34;chatgpt-plus-vs-claude-pro-which-ai-assistant-is-worth-20-per-month&#34;&gt;ChatGPT Plus vs Claude Pro: Which AI Assistant Is Worth $20 per Month?&lt;/h1&gt;&#xA;&lt;p&gt;Two subscriptions, same price, very different tools. ChatGPT Plus and Claude Pro both cost $20 per month, and both promise access to a frontier AI model with faster responses, higher usage limits, and early features. For anyone who only wants to pay for one, the decision comes down to how you actually use an AI assistant day to day.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>GitHub Copilot vs Cursor vs Codeium: Best AI Coding Assistant for Developers in 2025</title>
+      <link>https://techcompare.dev/2026/12/github-copilot-vs-cursor-vs-codeium-best-ai-coding-assistant-for-developers-in-2025/</link>
+      <pubDate>Wed, 09 Dec 2026 17:02:25 +0800</pubDate>
+      <guid>https://techcompare.dev/2026/12/github-copilot-vs-cursor-vs-codeium-best-ai-coding-assistant-for-developers-in-2025/</guid>
+      <description>&lt;h1 id=&#34;github-copilot-vs-cursor-vs-codeium-picking-the-right-ai-coding-assistant-in-2025&#34;&gt;GitHub Copilot vs. Cursor vs. Codeium: Picking the Right AI Coding Assistant in 2025&lt;/h1&gt;&#xA;&lt;p&gt;Stack Overflow&amp;rsquo;s 2024 developer survey found that 76% of developers are already using or planning to use AI tools this year—and the tooling market has responded with a crowded field of assistants all promising to write your code faster than you can. Three names come up most often in team discussions: GitHub Copilot, Cursor, and Codeium. They look similar in demos but differ sharply in architecture, pricing, and where they fit in a real workflow. Here&amp;rsquo;s a practical breakdown.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Midjourney vs DALL-E 3 vs Stable Diffusion: Best AI Image Generator Compared</title>
+      <link>https://techcompare.dev/2026/12/midjourney-vs-dall-e-3-vs-stable-diffusion-best-ai-image-generator-compared/</link>
+      <pubDate>Wed, 09 Dec 2026 17:02:25 +0800</pubDate>
+      <guid>https://techcompare.dev/2026/12/midjourney-vs-dall-e-3-vs-stable-diffusion-best-ai-image-generator-compared/</guid>
+      <description>&lt;h1 id=&#34;midjourney-vs-dall-e-3-vs-stable-diffusion-best-ai-image-generator-compared&#34;&gt;Midjourney vs DALL-E 3 vs Stable Diffusion: Best AI Image Generator Compared&lt;/h1&gt;&#xA;&lt;p&gt;Type &amp;ldquo;a photorealistic astronaut riding a horse through Times Square at golden hour&amp;rdquo; into three different AI image generators and you&amp;rsquo;ll get three wildly different results. One will look like a cinematic film still. Another will follow your prompt almost literally but feel a little flat. The third might look incredible—or like a melted wax figure, depending on which model you loaded and how you tuned it.&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>ChatGPT Plus vs Claude Pro: Which AI Assistant Is Worth $20 a Month in 2025?</title>
       <link>https://techcompare.dev/2026/12/chatgpt-plus-vs-claude-pro-which-ai-assistant-is-worth-20-a-month-in-2025/</link>
       <pubDate>Wed, 09 Dec 2026 13:02:16 +0800</pubDate>
@@ -69,13 +90,6 @@
       <pubDate>Tue, 08 Dec 2026 13:01:46 +0800</pubDate>
       <guid>https://techcompare.dev/2026/12/github-copilot-vs-cursor-vs-codeium-best-ai-coding-assistant-for-developers-tested/</guid>
       <description>&lt;h1 id=&#34;github-copilot-vs-cursor-vs-codeium-best-ai-coding-assistant-for-developers-tested&#34;&gt;GitHub Copilot vs Cursor vs Codeium: Best AI Coding Assistant for Developers Tested&lt;/h1&gt;&#xA;&lt;p&gt;Three AI coding tools dominate the conversation among developers right now: GitHub Copilot, Cursor, and Codeium. Each promises to write code faster, catch bugs earlier, and reduce the grind of boilerplate. But they approach the problem from very different angles, and &amp;ldquo;best&amp;rdquo; depends heavily on how you work.&lt;/p&gt;&#xA;&lt;p&gt;I spent several weeks running all three through the same set of everyday tasks—writing new features, refactoring legacy code, debugging, and navigating unfamiliar repositories—to see where each one earns its keep and where it falls short. Here&amp;rsquo;s what actually matters when you&amp;rsquo;re choosing one.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Midjourney vs DALL-E 3 vs Stable Diffusion: Best AI Image Generator Compared</title>
-      <link>https://techcompare.dev/2026/12/midjourney-vs-dall-e-3-vs-stable-diffusion-best-ai-image-generator-compared/</link>
-      <pubDate>Tue, 08 Dec 2026 13:01:46 +0800</pubDate>
-      <guid>https://techcompare.dev/2026/12/midjourney-vs-dall-e-3-vs-stable-diffusion-best-ai-image-generator-compared/</guid>
-      <description>&lt;h1 id=&#34;midjourney-vs-dall-e-3-vs-stable-diffusion-which-ai-image-generator-wins-in-2025&#34;&gt;Midjourney vs DALL-E 3 vs Stable Diffusion: Which AI Image Generator Wins in 2025?&lt;/h1&gt;&#xA;&lt;p&gt;Type &amp;ldquo;a cat astronaut drinking espresso on the moon&amp;rdquo; into three different AI image generators and you&amp;rsquo;ll get three wildly different results. One will look like a cinematic film still, another like a polished illustration, and the third might look like a photograph taken with a vintage lens—or a garbled mess, depending on the model you loaded.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Cursor vs GitHub Copilot vs Windsurf: Best AI Coding Assistant Compared</title>
